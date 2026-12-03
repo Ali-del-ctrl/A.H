@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Hany | Aspiring Data Engineer</title>
+<meta name="description" content="Portfolio of Ahmed Hany, a Computer Science student focused on data engineering, data pipelines and data warehousing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo" aria-label="Ahmed Hany, home">AH</a>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+      <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#learning">Learning</a>
+      <a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="theme" class="icon-btn" aria-label="Toggle light and dark theme"><i class="fa-solid fa-moon"></i></button>
+      <a class="btn btn-sm" href="assets/cv.pdf" download="Ahmed_Hany_CV.pdf"><i class="fa-solid fa-download"></i> CV</a>
+      <button id="burger" class="icon-btn burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="hello">Hello, I’m</p>
+      <h1>Ahmed Hany</h1>
+      <p class="role"><span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+      <p class="lead">Computer Science student passionate about transforming raw data into meaningful insights and building efficient data pipelines, database systems, and scalable data solutions.</p>
+      <div class="cta">
+        <a class="btn" href="assets/cv.pdf" download="Ahmed_Hany_CV.pdf"><i class="fa-solid fa-download"></i> Download CV</a>
+        <a class="btn btn-ghost" href="#projects">View Projects</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/Ah-Hany" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/ahmed-hany-b30692431" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:ahmed.hany.elsayed7@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="avatar"><img src="assets/images/profile.jpg" alt="Portrait of Ahmed Hany" width="520" height="520"></div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container about-grid reveal">
+    <div class="about-img"><img src="assets/images/about.jpg" alt="Ahmed Hany at a data center and cloud technology event" loading="lazy"></div>
+    <div>
+      <h2>About Me</h2>
+      <p>I am a Computer Science student at the Higher Technological Institute (HTI), passionate about Data Engineering and building efficient data solutions.</p>
+      <p>My technical interests include Python programming, SQL databases, ETL processes, data pipelines, data warehousing, and Big Data technologies.</p>
+      <p>I enjoy learning new technologies, solving technical problems, and developing practical projects that help transform raw data into valuable information.</p>
+      <p>My goal is to continuously improve my technical skills and build reliable data systems that support data-driven decisions.</p>
+      <div class="info-cards">
+        <div class="card"><i class="fa-solid fa-laptop-code"></i>Computer Science Student</div>
+        <div class="card"><i class="fa-solid fa-database"></i>Aspiring Data Engineer</div>
+        <div class="card"><i class="fa-solid fa-location-dot"></i>HTI – Egypt</div>
+        <div class="card"><i class="fa-solid fa-graduation-cap"></i>Expected Graduation: 2028</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="section alt">
+  <div class="container">
+    <h2 class="center">Education</h2>
+    <div class="timeline reveal">
+      <div class="tl-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div class="card tl-card">
+        <span class="chip">2024 – 2028 (expected)</span>
+        <h3>Bachelor’s Degree in Computer Science</h3>
+        <p class="muted">Higher Technological Institute (HTI), 10th of Ramadan City</p>
+        <p><strong>Overall Grade:</strong> Very Good</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <div class="container">
+    <h2 class="center">Technical Skills</h2>
+    <p class="sub center">Grouped by area, as practiced across training and projects.</p>
+    <div id="skillGrid" class="grid grid-3"></div>
+  </div>
+</section>
+
+<section id="projects" class="section alt">
+  <div class="container">
+    <h2 class="center">Projects</h2>
+    <div class="grid grid-2">
+      <article class="card project reveal">
+        <div class="shot"><img src="assets/images/raiseup-crm.jpg" alt="RaiseUp CRM data engineering project cover" width="1600" height="900" loading="lazy"></div>
+        <div class="p-body">
+          <span class="chip">Data Engineering Project</span>
+          <h3>RaiseUp CRM</h3>
+          <p>RaiseUp CRM is a Data Engineering project focused on building and working with data systems and processing technologies. The project showcases technologies used in modern data engineering workflows.</p>
+          <ul class="tags"><li>PostgreSQL</li><li>MongoDB</li><li>Apache Airflow</li><li>Apache Kafka</li><li>Python</li><li>Apache Spark</li></ul>
+          <div class="cta">
+            <a class="btn js-demo" href="https://ah-hany.github.io/Raiseup_CRM/" data-url="https://ah-hany.github.io/Raiseup_CRM/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            <a class="btn btn-ghost" href="https://github.com/Ah-Hany/Raiseup_CRM" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="card project reveal">
+        <div class="shot"><img src="assets/images/ecommerce-data-warehouse.jpg" alt="E-Commerce Data Warehouse project cover" width="1600" height="914" loading="lazy"></div>
+        <div class="p-body">
+          <span class="chip">Data Warehousing Project</span>
+          <h3>E-Commerce Data Warehouse</h3>
+          <p>An E-Commerce Data Warehouse project focused on organizing and managing data using database technologies and Python. It demonstrates data engineering and data warehousing concepts with an interactive application interface.</p>
+          <ul class="tags"><li>Python</li><li>PostgreSQL</li><li>MongoDB</li><li>Streamlit</li></ul>
+          <div class="cta">
+            <a class="btn js-demo" href="https://ah-hany.github.io/ecommerce_project/" data-url="https://ah-hany.github.io/ecommerce_project/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            <a class="btn btn-ghost" href="https://github.com/Ah-Hany/ecommerce_project" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View Code</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="learning" class="section">
+  <div class="container">
+    <h2 class="center">What I’ve Learned</h2>
+    <div id="learnGrid" class="grid grid-3"></div>
+  </div>
+</section>
+
+<section id="certifications" class="section alt">
+  <div class="container">
+    <h2 class="center">Certifications &amp; Training</h2>
+    <div class="grid grid-3">
+      <article class="card cert reveal">
+        <a class="cert-img" href="assets/images/RaiseUP.jpeg" target="_blank" rel="noopener" aria-label="Open certificate image"><img src="assets/images/RaiseUP.jpeg" alt="RaiseUp Data Engineering Diploma certificate" width="1150" height="1600" loading="lazy"></a>
+        <h3>RaiseUp Data Engineering Diploma</h3>
+        <p class="muted">RaiseUp Learning Solutions</p><p><strong>120 Training Hours</strong></p>
+        <a class="btn btn-ghost" href="https://crm.raiseuplearn.com/api/v1/certificates/verify/68a12283-2cf5-49f7-9b9b-32761cc79efc" target="_blank" rel="noopener">View Certificate</a>
+      </article>
+      <article class="card cert reveal">
+        <a class="cert-img" href="assets/images/Raiseup2.jpeg" target="_blank" rel="noopener" aria-label="Open certificate image"><img src="assets/images/Raiseup2.jpeg" alt="WASL Tech Data Engineering certificate of experience" width="1116" height="1600" loading="lazy"></a>
+        <h3>WASL Tech – Data Engineering Training</h3>
+        <p class="muted">WASL Tech</p><p><strong>84% – Very Good</strong></p>
+        <a class="btn btn-ghost" href="https://crm.raiseuplearn.com/api/v1/certificates/verify/2dc5afc2-1209-4ddd-be48-e0bae4969da4" target="_blank" rel="noopener">View Certificate</a>
+      </article>
+      <article class="card cert reveal">
+        <a class="cert-img" href="assets/images/cousera.jpeg" target="_blank" rel="noopener" aria-label="Open certificate image"><img src="assets/images/cousera.jpeg" alt="IBM ETL and Data Pipelines certificate on Coursera" width="1163" height="898" loading="lazy"></a>
+        <h3>IBM – ETL &amp; Data Pipelines with Shell, Airflow, Kafka</h3>
+        <p class="muted">IBM (Coursera)</p><p><strong>Issued Nov 2026</strong></p>
+        <a class="btn btn-ghost" href="https://www.coursera.org/account/accomplishments/verify/GLQ5YPAWWTYH" target="_blank" rel="noopener">View Certificate</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="container">
+    <h2 class="center">Contact Me</h2>
+    <p class="sub center">Have a project, opportunity, or question? Feel free to get in touch. I’d be happy to connect!</p>
+    <div class="contact-grid">
+      <div class="contact-links">
+        <a class="card" href="mailto:ahmed.hany.elsayed7@gmail.com"><i class="fa-solid fa-envelope"></i><span><b>Email</b>ahmed.hany.elsayed7@gmail.com</span></a>
+        <a class="card" href="tel:+201061490534"><i class="fa-solid fa-phone"></i><span><b>Phone</b>01061490534</span></a>
+        <a class="card" href="https://www.linkedin.com/in/ahmed-hany-b30692431" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i><span><b>LinkedIn</b>ahmed-hany-b30692431</span></a>
+        <a class="card" href="https://github.com/Ah-Hany" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i><span><b>GitHub</b>Ah-Hany</span></a>
+        <a class="card" href="https://wa.me/201061490534" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span><b>WhatsApp</b>Start a chat</span></a>
+      </div>
+      <form id="form" class="card form" novalidate>
+        <label>Full Name<input name="from_name" type="text" required minlength="2" autocomplete="name"></label>
+        <label>Email Address<input name="reply_to" type="email" required autocomplete="email"></label>
+        <label>Subject<input name="subject" type="text" required minlength="3"></label>
+        <label>Message<textarea name="message" rows="5" required minlength="10"></textarea></label>
+        <button class="btn" type="submit">Send Message</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <a id="mailto" class="muted small" href="mailto:ahmed.hany.elsayed7@gmail.com">Or send it from your email app instead</a>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container foot-grid">
+    <div><a href="#home" class="logo">AH</a><p><strong>Ahmed Hany</strong></p><p class="muted">Aspiring Data Engineer</p></div>
+    <nav class="foot-links" aria-label="Footer"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
+    <div class="socials">
+      <a href="https://github.com/Ah-Hany" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/ahmed-hany-b30692431" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:ahmed.hany.elsayed7@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+  <p class="copy">© 2026 Ahmed Hany. All Rights Reserved.</p>
+</footer>
+
+<button id="top" class="icon-btn top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
